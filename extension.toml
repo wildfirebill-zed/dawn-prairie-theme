@@ -1,0 +1,8 @@
+id = "dawn-prairie-theme"
+name = "Dawn Prairie Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "A dawn prairie theme for Zed."
+repository = "https://github.com/example/dawn-prairie-theme"
+themes = ["./themes/dawn-prairie.json"]
